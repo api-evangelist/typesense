@@ -72,7 +72,7 @@ Typesense is a fast, typo-tolerant, open-source search engine designed for devel
 
 Everything profiled for Typesense is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/typesense/](https://apis.io/providers/typesense/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (19)
 
 - [Typesense Analytics Events API](https://apis.io/apis/typesense/typesense-analytics-events-api/) — Log and retrieve user interaction events such as clicks, conversions, and visits for tracking search behavior and personalization.
 - [Typesense Analytics Operations API](https://apis.io/apis/typesense/typesense-analytics-operations-api/) — Operational endpoints for managing the analytics subsystem.
@@ -80,10 +80,29 @@ Everything profiled for Typesense is published on APIs.io rather than in this re
 - [Typesense Cluster Management API](https://apis.io/apis/typesense/typesense-cluster-management-api/) — Create, retrieve, update, and terminate Typesense Cloud clusters. Manage cluster lifecycle and generate Typesense Server API keys.
 - [Typesense Configuration Changes API](https://apis.io/apis/typesense/typesense-configuration-changes-api/) — Schedule, retrieve, list, and cancel configuration changes to running clusters such as memory upgrades, version changes, and HA toggles.
 - [Typesense Server Configuration Parameters API](https://apis.io/apis/typesense/typesense-server-configuration-parameters-api/) — Manage Typesense Server configuration parameters for cloud clusters.
+- [Typesense Collections API](https://apis.io/apis/typesense/typesense-collections-api/) — A collection is defined by a schema
+- [Typesense Conversations API](https://apis.io/apis/typesense/typesense-conversations-api/) — Conversational Search (RAG)
+- [Typesense Curation Sets API](https://apis.io/apis/typesense/typesense-curation-sets-api/) — Manage curation sets
+- [Typesense Debug API](https://apis.io/apis/typesense/typesense-debug-api/) — Debugging information
+- [Typesense Documents API](https://apis.io/apis/typesense/typesense-documents-api/) — A document is an individual record to be indexed and belongs to a collection
+- [Typesense Health API](https://apis.io/apis/typesense/typesense-health-api/) — The health API from Typesense, for health.
+- [Typesense Keys API](https://apis.io/apis/typesense/typesense-keys-api/) — Manage API Keys with fine-grain access control
+- [Typesense Nl Search Models API](https://apis.io/apis/typesense/typesense-nl-search-models-api/) — Manage NL search models
+- [Typesense Operations API](https://apis.io/apis/typesense/typesense-operations-api/) — Manage Typesense cluster
+- [Typesense Presets API](https://apis.io/apis/typesense/typesense-presets-api/) — Store and reference search parameters
+- [Typesense Stemming API](https://apis.io/apis/typesense/typesense-stemming-api/) — Manage stemming dictionaries
+- [Typesense Stopwords API](https://apis.io/apis/typesense/typesense-stopwords-api/) — Manage stopwords sets
+- [Typesense Synonyms API](https://apis.io/apis/typesense/typesense-synonyms-api/) — Manage synonyms
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Typesense Webhooks](https://apis.io/asyncapis/typesense/typesense-webhooks/)
 
 #### MCP servers (1)
 
@@ -97,11 +116,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Typesense Agentic Access](https://apis.io/agentic-access/typesense/typesense-agentic-access/)
 
-#### JSON Schema (66)
+#### JSON Schema (77)
 
 The data models the API reads and writes.
 
 - [Typesense Analytics Event](https://apis.io/schemas/typesense/typesense-analytics-event/)
+- [AnalyticsEventCreateResponse](https://apis.io/schemas/typesense/typesense-analytics-event-create-response/)
+- [AnalyticsEventCreateSchema](https://apis.io/schemas/typesense/typesense-analytics-event-create-schema/)
+- [AnalyticsRule](https://apis.io/schemas/typesense/typesense-analytics-rule/)
+- [AnalyticsRuleCreateSchema](https://apis.io/schemas/typesense/typesense-analytics-rule-create-schema/)
+- [AnalyticsStatus](https://apis.io/schemas/typesense/typesense-analytics-status/)
 - [AnalyticsEvent](https://apis.io/schemas/typesense/typesense-analyticsevent/)
 - [AnalyticsEventCreateResponse](https://apis.io/schemas/typesense/typesense-analyticseventcreateresponse/)
 - [AnalyticsEventCreateSchema](https://apis.io/schemas/typesense/typesense-analyticseventcreateschema/)
@@ -112,21 +136,16 @@ The data models the API reads and writes.
 - [ApiKeySchema](https://apis.io/schemas/typesense/typesense-apikeyschema/)
 - [ApiKeysResponse](https://apis.io/schemas/typesense/typesense-apikeysresponse/)
 - [Cluster](https://apis.io/schemas/typesense/typesense-cluster/)
+- [ClusterApiKeys](https://apis.io/schemas/typesense/typesense-cluster-api-keys/)
+- [ClusterCreateSchema](https://apis.io/schemas/typesense/typesense-cluster-create-schema/)
+- [ClusterUpdateSchema](https://apis.io/schemas/typesense/typesense-cluster-update-schema/)
 - [ClusterApiKeys](https://apis.io/schemas/typesense/typesense-clusterapikeys/)
 - [ClusterCreateSchema](https://apis.io/schemas/typesense/typesense-clustercreateschema/)
 - [ClusterUpdateSchema](https://apis.io/schemas/typesense/typesense-clusterupdateschema/)
 - [Typesense Collection](https://apis.io/schemas/typesense/typesense-collection/)
 - [CollectionAlias](https://apis.io/schemas/typesense/typesense-collectionalias/)
 - [CollectionAliasesResponse](https://apis.io/schemas/typesense/typesense-collectionaliasesresponse/)
-- [CollectionAliasSchema](https://apis.io/schemas/typesense/typesense-collectionaliasschema/)
-- [CollectionResponse](https://apis.io/schemas/typesense/typesense-collectionresponse/)
-- [CollectionSchema](https://apis.io/schemas/typesense/typesense-collectionschema/)
-- [CollectionUpdateSchema](https://apis.io/schemas/typesense/typesense-collectionupdateschema/)
-- [ConfigurationChange](https://apis.io/schemas/typesense/typesense-configurationchange/)
-- [ConfigurationChangeCreateSchema](https://apis.io/schemas/typesense/typesense-configurationchangecreateschema/)
-- [ConversationalSearchResult](https://apis.io/schemas/typesense/typesense-conversationalsearchresult/)
-- [ConversationModel](https://apis.io/schemas/typesense/typesense-conversationmodel/)
-- …and 41 more published on APIs.io
+- …and 52 more published on APIs.io
 
 #### JSON Structure (3)
 
@@ -188,6 +207,17 @@ Postman and Open Collection request collections.
 - [Typesense Analytics Analytics Events Synonym Sets API](https://apis.io/collections/typesense/open-typesense-synonym-sets-api/)
 - …and 2 more published on APIs.io
 
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Typesense Analytics Events Api Phrasing Overlay](https://apis.io/overlays/typesense/typesense-analytics-events-api-phrasing-overlay/)
+- [Typesense Analytics Operations Api Phrasing Overlay](https://apis.io/overlays/typesense/typesense-analytics-operations-api-phrasing-overlay/)
+- [Typesense Analytics Rules Api Phrasing Overlay](https://apis.io/overlays/typesense/typesense-analytics-rules-api-phrasing-overlay/)
+- [Typesense Cluster Management Api Phrasing Overlay](https://apis.io/overlays/typesense/typesense-cluster-management-api-phrasing-overlay/)
+- [Typesense Configuration Changes Api Phrasing Overlay](https://apis.io/overlays/typesense/typesense-configuration-changes-api-phrasing-overlay/)
+- [Typesense Server Configuration Parameters Api Phrasing Overlay](https://apis.io/overlays/typesense/typesense-server-configuration-parameters-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -225,26 +255,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://typesense.org)
 - [Documentation](https://typesense.org/docs/)
+- [Getting started](https://docs.docker.com/accounts/organization/setup/orgs/)
 - [Pricing](https://typesense.org/pricing/)
+- [Support](https://typesense.org/support)
 - [Blog](https://typesense.org/blog/)
-- [Terms of service](https://typesense.org/terms/)
 - [Privacy policy](https://typesense.org/privacy/)
 - [GitHub](https://github.com/typesense)
 
 ## API Evangelist rating
 
-**Kin Score 38.8** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 40.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 60.3 |
-| Contract governance | 23.5 |
-| Operational transparency | 10.5 |
+| Contract quality | 67.6 |
+| Contract governance | 29.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 45.8** — agent-ready (gated down from agent-native)
+**Agent readiness 47.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -269,8 +300,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/typesense/](https://apis.io/providers/typesense/).
 
