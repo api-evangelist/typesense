@@ -72,7 +72,7 @@ Typesense is a fast, typo-tolerant, open-source search engine designed for devel
 
 Everything profiled for Typesense is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/typesense/](https://apis.io/providers/typesense/)** — or go straight to one of the APIs or properties below.
 
-### APIs (19)
+### APIs (20)
 
 - [Typesense Analytics Events API](https://apis.io/apis/typesense/typesense-analytics-events-api/) — Log and retrieve user interaction events such as clicks, conversions, and visits for tracking search behavior and personalization.
 - [Typesense Analytics Operations API](https://apis.io/apis/typesense/typesense-analytics-operations-api/) — Operational endpoints for managing the analytics subsystem.
@@ -93,6 +93,7 @@ Everything profiled for Typesense is published on APIs.io rather than in this re
 - [Typesense Stemming API](https://apis.io/apis/typesense/typesense-stemming-api/) — Manage stemming dictionaries
 - [Typesense Stopwords API](https://apis.io/apis/typesense/typesense-stopwords-api/) — Manage stopwords sets
 - [Typesense Synonyms API](https://apis.io/apis/typesense/typesense-synonyms-api/) — Manage synonyms
+- [Typesense Analytics API](https://apis.io/apis/typesense/typesense-analytics-api/) — Typesense can aggregate search queries for both analytics purposes and for query suggestions.
 
 ### Published properties
 
@@ -116,7 +117,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Typesense Agentic Access](https://apis.io/agentic-access/typesense/typesense-agentic-access/)
 
-#### JSON Schema (77)
+#### JSON Schema (121)
 
 The data models the API reads and writes.
 
@@ -132,20 +133,20 @@ The data models the API reads and writes.
 - [AnalyticsRule](https://apis.io/schemas/typesense/typesense-analyticsrule/)
 - [AnalyticsRuleCreateSchema](https://apis.io/schemas/typesense/typesense-analyticsrulecreateschema/)
 - [AnalyticsStatus](https://apis.io/schemas/typesense/typesense-analyticsstatus/)
+- [ApiKey](https://apis.io/schemas/typesense/typesense-api-key/)
+- [ApiKeyDeleteResponse](https://apis.io/schemas/typesense/typesense-api-key-delete-response/)
+- [ApiKeySchema](https://apis.io/schemas/typesense/typesense-api-key-schema/)
+- [ApiKeysResponse](https://apis.io/schemas/typesense/typesense-api-keys-response/)
 - [ApiKey](https://apis.io/schemas/typesense/typesense-apikey/)
 - [ApiKeySchema](https://apis.io/schemas/typesense/typesense-apikeyschema/)
 - [ApiKeysResponse](https://apis.io/schemas/typesense/typesense-apikeysresponse/)
+- [APIStatsResponse](https://apis.io/schemas/typesense/typesense-apistats-response/)
 - [Cluster](https://apis.io/schemas/typesense/typesense-cluster/)
 - [ClusterApiKeys](https://apis.io/schemas/typesense/typesense-cluster-api-keys/)
 - [ClusterCreateSchema](https://apis.io/schemas/typesense/typesense-cluster-create-schema/)
 - [ClusterUpdateSchema](https://apis.io/schemas/typesense/typesense-cluster-update-schema/)
 - [ClusterApiKeys](https://apis.io/schemas/typesense/typesense-clusterapikeys/)
-- [ClusterCreateSchema](https://apis.io/schemas/typesense/typesense-clustercreateschema/)
-- [ClusterUpdateSchema](https://apis.io/schemas/typesense/typesense-clusterupdateschema/)
-- [Typesense Collection](https://apis.io/schemas/typesense/typesense-collection/)
-- [CollectionAlias](https://apis.io/schemas/typesense/typesense-collectionalias/)
-- [CollectionAliasesResponse](https://apis.io/schemas/typesense/typesense-collectionaliasesresponse/)
-- …and 52 more published on APIs.io
+- …and 96 more published on APIs.io
 
 #### JSON Structure (3)
 
